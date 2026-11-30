@@ -74,8 +74,8 @@ Data parallelism, SIMT and warps, thread blocks and grids, memory coalescing, wa
 
 ```
 .
-├── PDC_Project_Health_II.ipynb   # final notebook with all outputs
-├── results/                      # graphs and result files from the run
+├── PDC_Project_Breast_Cancer_Wisconsin.ipynb   # final notebook with all outputs
+├── report/                      # graphs and result files from the run
 └── README.md
 ```
 
